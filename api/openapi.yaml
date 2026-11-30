@@ -702,14 +702,14 @@ paths:
                 repairJobId: { type: integer, format: int64 }
       responses:
         '201':
-          description: Hóa đơn gồm nhân công + phụ tùng + VAT 10%
+          description: Hóa đơn gồm nhân công + phụ tùng + VAT 10%; nếu phiếu đã có hóa đơn, trả về hóa đơn đã tồn tại (idempotent)
           content:
             application/json:
               schema:
                 type: object
                 properties:
                   data: { $ref: '#/components/schemas/Invoice' }
-        '409': { description: Phiếu chưa hoàn thành hoặc đã có hóa đơn }
+        '409': { description: Phiếu chưa hoàn thành }
 
   /invoices/{id}/pay:
     put:
