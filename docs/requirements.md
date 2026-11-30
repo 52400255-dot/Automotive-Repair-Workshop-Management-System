@@ -78,7 +78,7 @@ Scenario: Hóa đơn gồm VAT 10%
 | NFR-02 | Bảo mật: JWT + RBAC cho 6 role; password hash bcrypt; SQL parameterized |
 | NFR-03 | API response time ≤ 500ms |
 | NFR-04 | Unit test coverage ≥ 60% cho business logic |
-| NFR-05 | Mọi endpoint tuân thủ hợp đồng `api/openapi.yaml` |
+| NFR-05 | Các endpoint trong phạm vi hợp đồng tuân thủ `api/openapi.yaml` (31 đường dẫn lõi); nhóm mở rộng (shifts, appointments, notifications) và endpoint bổ trợ được mô tả trong báo cáo |
 
 ## 4. Ma trận phân quyền (RBAC)
 
@@ -89,9 +89,9 @@ Scenario: Hóa đơn gồm VAT 10%
 | Tiếp nhận xe, tạo phiếu | — | ✅ | — | — | — | — |
 | Phân công thợ | — | ✅ | ✅ | — | — | — |
 | Chẩn đoán, cập nhật tiến độ | — | — | — | ✅ | — | — |
-| Ghi nhận phụ tùng (trừ kho) | — | — | — | ✅ | — | — |
-| Quản lý kho, nhập hàng | — | — | — | — | ✅ | ✅ |
+| Ghi nhận phụ tùng (trừ kho) | — | — | — | ✅ | ✅ | ✅ |
+| Quản lý kho, nhập hàng | — | — | ✅ | — | ✅ | ✅ |
 | Tạo báo giá | — | ✅ | — | — | — | — |
-| Duyệt/từ chối báo giá | ✅ | ✅ | — | — | — | — |
+| Duyệt/từ chối báo giá | ✅ | — | — | — | — | — |
 | Xuất hóa đơn, ghi nhận thanh toán | — | ✅ | — | — | — | ✅ |
 | Quản lý user & phân quyền | — | — | — | — | — | ✅ |
